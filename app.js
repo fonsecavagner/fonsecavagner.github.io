@@ -120,3 +120,42 @@ galleryShell?.addEventListener("keydown", (event) => {
 });
 
 renderGallery();
+
+const copyButtons = document.querySelectorAll("[data-copy]");
+
+function legacyCopy(text) {
+  const area = document.createElement("textarea");
+  area.value = text;
+  area.setAttribute("readonly", "");
+  area.style.position = "fixed";
+  area.style.opacity = "0";
+  document.body.appendChild(area);
+  area.select();
+  let ok = false;
+  try { ok = document.execCommand("copy"); } catch { ok = false; }
+  area.remove();
+  return ok;
+}
+
+copyButtons.forEach((button) => {
+  const status = button.parentElement?.querySelector('[role="status"]');
+  button.addEventListener("click", async () => {
+    const text = button.dataset.copy || "";
+    let ok = false;
+    try {
+      await navigator.clipboard.writeText(text);
+      ok = true;
+    } catch {
+      ok = legacyCopy(text);
+    }
+    const label = button.textContent;
+    button.classList.toggle("is-copied", ok);
+    button.textContent = ok ? "Copiado!" : "Copie manualmente";
+    if (status) status.textContent = ok ? `Chave Pix ${text} copiada.` : `Não foi possível copiar; a chave é ${text}.`;
+    window.setTimeout(() => {
+      button.classList.remove("is-copied");
+      button.textContent = label;
+      if (status) status.textContent = "";
+    }, 3200);
+  });
+});
