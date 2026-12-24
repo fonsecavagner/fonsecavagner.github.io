@@ -48,6 +48,7 @@
         <article><span class="layer-index">07</span><h3>Aprendizado de comportamento</h3><p>Valores legítimos vistos em execuções consecutivas viram exceções aprendidas; quando deixam de aparecer, viram obsoletas automaticamente. Exceções manuais, reconhecimento de falha e ajuste CRIT/WARN por máquina.</p></article>
         <article><span class="layer-index">08</span><h3>Chamados automáticos</h3><p>Falhas de SCA e de CVE entram nas regras de notificação e abrem ou fecham chamados do cliente pelo fluxo de monitoração já configurado.</p></article>
         <article><span class="layer-index">09</span><h3>Política só quando muda</h3><p>A política SCA tem um hash; se nada mudou, o servidor responde "unchanged" e não reenvia as regras, economizando banda e CPU do agente.</p></article>
+        <article><span class="layer-index">10</span><h3>Notificações sem excesso</h3><p>Cada avaliação é processada uma única vez, mesmo com o agente reenviando o último resultado a cada telemetria. Só mudanças reais de estado notificam, e cada item SCA ou CVE segue as mesmas regras de agrupamento (imediato, quantidade, janela de tempo ou ambos) das demais notificações do Telegram e do e-mail.</p></article>
       </div>
       <div class="security-tables">
         <div class="load-card"><h3>Frequência e custo por máquina (medido: CIS Nível 1, 52 regras Linux)</h3><table><thead><tr><th>Execuções por dia</th><th>Intervalo</th><th>CPU por dia</th><th>CPU por mês</th><th>Quando usar</th></tr></thead><tbody>
