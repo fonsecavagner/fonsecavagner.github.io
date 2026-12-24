@@ -103,3 +103,8 @@
 @media(max-width:1100px){.layer-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){.security-tables,.support-section{grid-template-columns:1fr}.security-fixes ul{grid-template-columns:1fr}.layer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.layer-grid{grid-template-columns:1fr}.support-strip{padding:16px 22px}.pix-chip{width:100%;border-radius:14px}.pix-chip code{flex:1 1 100%;order:3}.security-section,.support-section{padding:64px 22px}}
+
+.sca-section{padding:96px clamp(20px,6vw,84px);background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(0,0,0,0));border-top:1px solid rgba(127,127,127,.18)}
+.sca-section .security-heading{max-width:980px;margin-bottom:28px}
+.sca-links{margin-top:8px}
+.sca-section .security-heading .eyebrow{color:#2e6c8c}.sca-section .security-heading h2{color:#173349;letter-spacing:-.045em}.sca-section .security-heading p:not(.eyebrow){color:var(--muted);font-size:15px;max-width:860px;line-height:1.7}.sca-section .security-heading p strong{color:#203b4e}
