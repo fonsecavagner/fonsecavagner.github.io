@@ -108,3 +108,9 @@
 .sca-section .security-heading{max-width:980px;margin-bottom:28px}
 .sca-links{margin-top:8px}
 .sca-section .security-heading .eyebrow{color:#2e6c8c}.sca-section .security-heading h2{color:#173349;letter-spacing:-.045em}.sca-section .security-heading p:not(.eyebrow){color:var(--muted);font-size:15px;max-width:860px;line-height:1.7}.sca-section .security-heading p strong{color:#203b4e}
+.capability-grid{align-items:start}
+.capability-card .card-subtitle{margin:-2px 0 14px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#3d7fa0}
+.capability-card .card-list{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.capability-card .card-list li{position:relative;padding-left:15px;color:#5f7582;font-size:12.5px;line-height:1.6}
+.capability-card .card-list li::before{content:"";position:absolute;left:0;top:.58em;width:6px;height:6px;border-radius:50%;background:#4b8dad}
+.capability-card .card-list strong{display:block;margin-bottom:1px;color:#203b4e;font-size:13px;letter-spacing:-.01em}
