@@ -114,3 +114,7 @@
 .capability-card .card-list li{position:relative;padding-left:15px;color:#5f7582;font-size:12.5px;line-height:1.6}
 .capability-card .card-list li::before{content:"";position:absolute;left:0;top:.58em;width:6px;height:6px;border-radius:50%;background:#4b8dad}
 .capability-card .card-list strong{display:block;margin-bottom:1px;color:#203b4e;font-size:13px;letter-spacing:-.01em}
+.card-dark .card-subtitle{color:#8fc3dc}
+.card-dark .card-list li{color:#bdcdd6}
+.card-dark .card-list strong{color:#fff}
+.card-dark .card-list li::before{background:#6fb3d4}
